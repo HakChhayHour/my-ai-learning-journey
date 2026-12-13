@@ -9,5 +9,6 @@ Currently learning:
 - SQL
 
 This repository is where I'll share my learning progress, experiments, and first projects as I work toward becoming an AI Engineer.
+    (Still in processing XD)
 
 Thanks for visiting!
